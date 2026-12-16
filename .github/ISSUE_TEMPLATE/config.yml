@@ -1,0 +1,11 @@
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: Technical Support / پشتیبانی فنی
+    url: https://havaraneng.ir/
+    about: Visit HAVARAN ENG for support and contact information.
+
+  - name: Security Vulnerability / گزارش آسیب‌پذیری امنیتی
+    url: https://github.com/aminhavaran-png/havaran-frp-downloads/security/advisories/new
+    about: Report security vulnerabilities privately. Do not report them in public issues.
