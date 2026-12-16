@@ -1,0 +1,52 @@
+
+name: Feature Request
+description: Suggest a new feature or improvement for FRP Designer.
+title: "[Feature Request]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Feature Request
+
+        Thank you for suggesting an improvement to FRP Designer.
+        Please describe your idea clearly.
+
+        ## پیشنهاد قابلیت جدید
+
+        از پیشنهاد شما برای بهبود FRP Designer سپاسگزاریم.
+        لطفاً درخواست خود را با جزئیات توضیح دهید.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Need / مشکل یا نیاز
+      description: What problem would this feature solve?
+      placeholder: Describe the problem or limitation...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution / راهکار پیشنهادی
+      description: Describe the feature or improvement you would like.
+      placeholder: Explain your suggested feature...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives / راهکارهای جایگزین
+      description: Have you considered any alternative solutions?
+      placeholder: Optional
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information / اطلاعات تکمیلی
+      description: Add examples, screenshots, or other relevant details.
+      placeholder: Optional
+    validations:
+      required: false
